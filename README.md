@@ -88,6 +88,7 @@ plt.show()
 
 ## OUTPUT:
 
+<img width="1257" height="680" alt="image" src="https://github.com/user-attachments/assets/1117dbe5-ef8b-4022-995b-af197ff97e61" />
 
 
 
