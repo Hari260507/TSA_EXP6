@@ -1,5 +1,5 @@
 ## Ex.No: 6 HOLT WINTERS METHOD
-## Date:23-04-2025
+## Date:30-09-2025
 
 ## AIM:
 
@@ -87,6 +87,10 @@ plt.show()
 ```
 
 ## OUTPUT:
+
+<img width="716" height="540" alt="image" src="https://github.com/user-attachments/assets/74710a40-4330-4a78-9be8-843ed43c1052" />
+
+<img width="707" height="541" alt="image" src="https://github.com/user-attachments/assets/ffaeed1b-8658-4abc-aadd-2e3176e8fe62" />
 
 <img width="1257" height="680" alt="image" src="https://github.com/user-attachments/assets/1117dbe5-ef8b-4022-995b-af197ff97e61" />
 
